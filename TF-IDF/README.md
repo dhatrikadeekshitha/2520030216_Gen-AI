@@ -15,7 +15,7 @@ To implement TF-IDF (Term Frequency–Inverse Document Frequency) using Python a
 ## Project Structure
 
 ```text
-week11/
+TF-IDF/
 │
 └── TF_IDF.ipynb
 ```
